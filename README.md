@@ -14,7 +14,7 @@ medical imaging models, and real-time vision without sending data to the cloud.
 ### 🔬 Featured Work
 | Project | What it does | Stack |
 |---|---|---|
-| [School_Management_System](https://github.com/sakib-hasan-AI/School_Management_System)] | A multi-tenant, bilingual (Bangla / English) School Management System built for schools in Bangladesh. One deployment serves many schools. Each school's office, teachers, accountants, parents and students get their own panel, and every school's data is kept apart.| .... |
+| [School_Management_System](https://github.com/sakib-hasan-AI/School_Management_System)] | A multi-tenant, bilingual (Bangla / English) School Management System built for schools in Bangladesh. One deployment serves many schools. Each school's office, teachers, accountants, parents and students get their own panel, and every school's data is kept apart.| Go, PostgreSQL, Redis, Next.js |
 | [Knowledge OS](https://github.com/sakib-hasan-AI/Knowledge_OS) | Local agentic research assistant | ... |
 
 ### 🧰 Tech Stack
